@@ -1,6 +1,6 @@
 # k-science-pde
 
-K1627 · 偏微分网格 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1627 · 偏微分网格 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 一维稳态泊松方程 -u''(x) = f 有限差分网格求解器（Dirichlet 边界 + Thomas 追赶法），验证离散残差。
 
@@ -11,7 +11,7 @@ K1627 · 偏微分网格 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import science_pde;`：
 
 ```sh
-k add kense-labs/k-science-pde --version "^0.1.0"
+k add kense-labs/k-science-pde --version "^0.1.1"
 k lock
 k audit
 ```
