@@ -2,7 +2,7 @@ namespace science_pde;
 
 import std;
 import math;
-import .internal.core;
+import .internal.science_pde_core;
 
 struct GridSolution {
     ok:       bool    = false,
@@ -49,6 +49,6 @@ fn solve_grid(n: i64, length: f64, left: f64, right: f64, src: f64) -> GridSolut
         out.u[i + 1] = dp[i] - cp[i] * out.u[i + 2];
         i -= 1;
     }
-    out.residual = core::discrete_residual(out.u[..], n, h, src);
+    out.residual = science_pde_core::discrete_residual(out.u[..], n, h, src);
     return out;
 }
