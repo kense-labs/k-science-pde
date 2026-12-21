@@ -12,13 +12,13 @@ struct GridSolution {
     residual: f64     = 0.0,
 }
 
-fn pde_diagnostic(rc: i64) -> const u8[:] {
+inline fn pde_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid grid node count or domain length";
 }
 
 // Solves -u''(x) = src on [0, length] with u(0)=left, u(L)=right
-fn solve_grid(n: i64, length: f64, left: f64, right: f64, src: f64) -> GridSolution {
+inline fn solve_grid(n: i64, length: f64, left: f64, right: f64, src: f64) -> GridSolution {
     if n < 3 || n > 16 || length <= 0.0 {
         return GridSolution { ok: false, rc: 1, .. };
     }
